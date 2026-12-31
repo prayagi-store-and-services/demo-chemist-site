@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>नमूना मेडिकल स्टोर, नैनी, प्रयागराज — लाइसेंसी मेडिकल स्टोर (डेमो)</title>
+<meta name="description" content="यह एक डेमो वेबसाइट है। नमूना मेडिकल स्टोर, नैनी, प्रयागराज — दवा उपलब्धता, इस हफ़्ते का स्टॉक, होम डिलीवरी और WhatsApp पर पर्चा भेजने की सुविधा।">
+<meta name="theme-color" content="#0b6b53">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="demo-ribbon" role="note">
+  <strong>यह एक डेमो वेबसाइट है — नमूना</strong>
+  <span>सभी नाम, नंबर, लाइसेंस और कीमतें नमूना हैं</span>
+</div>
+
+<header class="site-head">
+  <div class="head-top">
+    <div class="logo" aria-hidden="true">℞</div>
+    <div class="head-text">
+      <h1 id="shopName">नमूना मेडिकल स्टोर</h1>
+      <p class="tagline" id="shopTagline">नैनी, प्रयागराज</p>
+    </div>
+  </div>
+  <div class="badge-row">
+    <span class="badge" id="shopBadge">लाइसेंसी मेडिकल स्टोर</span>
+    <span class="badge badge-ghost" id="badgeDelhi">होम डिलीवरी उपलब्ध</span>
+  </div>
+  <div class="head-actions">
+    <a class="btn btn-call" id="callBtn" href="tel:+910000000000"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.2 2.4 3.2 4.4 5.6 5.6l1.9-1.9c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V19c0 .6-.4 1-1 1C10.6 20 4 13.4 4 5c0-.6.4-1 1-1h3.1c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1l-1.9 1.9z"/></svg>कॉल करें</a>
+    <a class="btn btn-wa" id="waBtn" href="https://wa.me/910000000000" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <div class="open-status" id="openStatus">समय देखा जा रहा है…</div>
+</header>
+
+<main>
+
+  <section class="card card-licence" id="licence">
+    <div class="card-head">
+      <h2>लाइसेंस व फार्मासिस्ट विवरण</h2>
+      <span class="pill">अनिवार्य जानकारी</span>
+    </div>
+    <p class="muted small">औषधि एवं प्रसाधन सामग्री नियमावली के तहत दुकान पर यह जानकारी दर्शनीय होनी चाहिए। यहाँ दी गई सभी प्रविष्टियाँ नमूना हैं।</p>
+    <dl class="kv">
+      <div><dt>औषधि लाइसेंस सं.</dt><dd id="licNo">DL-XX-000000 (नमूना)</dd></div>
+      <div><dt>लाइसेंस का प्रकार</dt><dd id="licType">फॉर्म 20/21 — खुदरा दवा बिक्री (नमूना)</dd></div>
+      <div><dt>लाइसेंस धारक का नाम</dt><dd id="licHolder">नमूना — श्री राम कुमार शर्मा</dd></div>
+      <div><dt>धारक का पता</dt><dd id="licAddr">मुख्य बाज़ार रोड, नैनी, प्रयागराज — 211008 (नमूना)</dd></div>
+      <div><dt>फार्मासिस्ट का नाम</dt><dd id="phName">नमूना — डॉ. सुनीता वर्मा</dd></div>
+      <div><dt>फार्मासिस्ट रजिस्ट्रेशन सं.</dt><dd id="phReg">UP-REG-000000 (नमूना)</dd></div>
+      <div><dt>लाइसेंस की वैधता</dt><dd id="licValid">31 मार्च 2027 तक (नमूना)</dd></div>
+      <div><dt>जारीकर्ता</dt><dd id="licIssuer">औषधि नियंत्रक, उत्तर प्रदेश (नमूना)</dd></div>
+    </dl>
+    <p class="notice">दवाइयाँ केवल वैध पर्चे पर दी जाती हैं। नशीली/स्केड्यूल-एच दवाओं के लिए डॉक्टर का पर्चा ज़रूरी है।</p>
+  </section>
+
+  <section class="card" id="search">
+    <div class="card-head">
+      <h2>दवा उपलब्धता</h2>
+      <span class="pill pill-green" id="stockCount">—</span>
+    </div>
+    <p class="muted small">नाम या काम से खोजें — जैसे <em>बुखार</em>, <em>BP</em>, <em>सिरदर्द</em>।</p>
+    <label class="searchbox">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M14.7 14.7 19.5 19.5"/></svg>
+      <input id="searchInput" type="search" placeholder="दवा या बीमारी लिखें…" autocomplete="off">
+    </label>
+    <div class="chips" id="chips"></div>
+    <ul class="med-list" id="medList"></ul>
+    <p class="empty" id="emptyMsg" hidden>इस नाम से कुछ नहीं मिला। हमें WhatsApp पर पूछें — मंगा देंगे।</p>
+    <a class="btn btn-wa btn-block" id="waAsk" href="#" target="_blank" rel="noopener">जो चाहिए वो WhatsApp पर पूछें</a>
+  </section>
+
+  <section class="card" id="weekly">
+    <div class="card-head">
+      <h2>इस हफ़्ते का स्टॉक</h2>
+      <span class="pill">हर सोमवार अपडेट</span>
+    </div>
+    <p class="muted small" id="weeklyDate">—</p>
+    <ul class="week-list" id="weekList"></ul>
+    <p class="muted small">स्टॉक खत्म होने पर WhatsApp पर बता देंगे — मंगाने में 1–2 दिन लगते हैं।</p>
+  </section>
+
+  <section class="card" id="delivery">
+    <div class="card-head"><h2>होम डिलीवरी</h2><span class="pill pill-green">नैनी में</span></div>
+    <div class="deliv-grid" id="delivGrid"></div>
+    <ol class="steps" id="delivSteps"></ol>
+  </section>
+
+  <section class="card card-rx" id="prescription">
+    <div class="card-head"><h2>पर्चे की फोटो WhatsApp पर भेजें</h2></div>
+    <p class="muted small">डॉक्टर का पर्चा फोटो से खींचें, नीचे चुनें और WhatsApp पर भेज दें। दवा तैयार होते ही हम बता देंगे।</p>
+    <label class="upload">
+      <input id="rxInput" type="file" accept="image/*">
+      <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h3.2L8.3 5h7.4l1.6 2.5h3.2v11H3.5z"/><circle cx="12" cy="12.8" r="3.3"/></svg>पर्चे की फोटो चुनें</span>
+    </label>
+    <div class="rx-preview" id="rxPreview" hidden>
+      <img id="rxImg" alt="चुनी गई पर्चे की फोटो">
+      <p class="small muted" id="rxName"></p>
+    </div>
+    <a class="btn btn-wa btn-block" id="rxSend" href="#" target="_blank" rel="noopener" aria-disabled="true">WhatsApp खोलें</a>
+    <p class="muted small">WhatsApp खुलने पर फोटो अटैच करके भेजें — तब दुकान वाले को पर्चा मिलेगा।</p>
+  </section>
+
+  <section class="card" id="hours">
+    <div class="card-head"><h2>दुकान का समय</h2></div>
+    <table class="hours" id="hoursTable"></table>
+    <p class="muted small" id="sundayNote"></p>
+  </section>
+
+  <section class="card" id="location">
+    <div class="card-head"><h2>पता व नक्शा</h2></div>
+    <p class="addr" id="shopAddr"></p>
+    <a class="map-wrap" id="mapBox" href="#" target="_blank" rel="noopener" aria-label="OpenStreetMap पर दुकान की जगह देखें">
+      <div class="map-canvas" id="mapCanvas"></div>
+      <span class="map-pin" aria-hidden="true"><svg viewBox="0 0 24 32"><path d="M12 0C5.9 0 1 4.9 1 11c0 8.2 11 21 11 21s11-12.8 11-21c0-6.1-4.9-11-11-11z" fill="#0b6b53"/><circle cx="12" cy="11" r="4.2" fill="#fff"/></svg></span>
+      <span class="map-attr">© OpenStreetMap contributors</span>
+    </a>
+    <a class="btn btn-ghost btn-block" id="dirBtn" href="#" target="_blank" rel="noopener">नक्शे में दिशा देखें</a>
+    <p class="muted small">नक्शा OpenStreetMap का है — कोई शुल्क या API key नहीं लगती।</p>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <p><strong>यह एक डेमो वेबसाइट है — नमूना।</strong> किसी असली दुकान, फार्मासिस्ट या लाइसेंस से इसका संबंध नहीं है। सभी विवरण उदाहरण के लिए हैं।</p>
+  <p class="small muted">दवा बिक्री के लिए वैध औषधि लाइसेंस और योग्य फार्मासिस्ट का होना अनिवार्य है। असली वेबसाइट बनाते समय यहाँ असली लाइसेंस संख्या, धारक का नाम-पता, फार्मासिस्ट का नाम व रजिस्ट्रेशन संख्या और वैधता तिथि भरनी होगी।</p>
+  <p class="small muted">© <span id="year"></span> नमूना मेडिकल स्टोर · डेमो उदाहरण</p>
+</footer>
+
+<div class="sticky-bar">
+  <a class="sb sb-call" id="sbCall" href="tel:+910000000000"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.2 2.4 3.2 4.4 5.6 5.6l1.9-1.9c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V19c0 .6-.4 1-1 1C10.6 20 4 13.4 4 5c0-.6.4-1 1-1h3.1c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1l-1.9 1.9z"/></svg>कॉल करें</a>
+  <a class="sb sb-wa" id="sbWa" href="https://wa.me/910000000000" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="sb sb-rx" href="#prescription">पर्चा भेजें</a>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
